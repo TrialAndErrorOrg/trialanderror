@@ -1,7 +1,6 @@
-import { Rule, RuleAttr, Element, Schema, Info, AttributeValue } from './types.js'
+import { Rule, RuleAttr, Element, Info, AttributeValue } from './types.js'
 
 import { stringify as commas } from 'comma-separated-tokens'
-import { find } from 'property-information'
 import { hasAttribute } from 'xast-util-has-attribute'
 import { stringify as spaces } from 'space-separated-tokens'
 import { zwitch } from 'zwitch'
@@ -25,15 +24,14 @@ const handle = zwitch('operator', {
 /**
  * @param {Rule} query
  * @param {Element} element
- * @param {Schema} schema
  * @returns {boolean}
  */
-export function attribute(query: Rule, element: Element, schema: Schema): boolean {
+export function attribute(query: Rule, element: Element): boolean {
   const attrs = query.attrs
   let index = -1
 
   while (++index < attrs.length) {
-    if (!handle(attrs[index], element, find(schema, attrs[index].name))) {
+    if (!handle(attrs[index], element, { attribute: attrs[index].name })) {
       return false
     }
   }

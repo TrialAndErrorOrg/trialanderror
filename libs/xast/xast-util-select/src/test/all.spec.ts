@@ -108,3 +108,12 @@ test('all together now', () => {
     x('dt', { title: 'bar' }, 'Alpha'),
   ])
 })
+
+test('matches attribute names case-sensitively', () => {
+  const upper = x('item', { Type: 'book' })
+  const lower = x('item', { type: 'book' })
+  const tree = u('root', [upper, lower])
+
+  expect(selectAll('item[Type="book"]', tree)).toEqual([upper])
+  expect(selectAll('item[type="book"]', tree)).toEqual([lower])
+})
