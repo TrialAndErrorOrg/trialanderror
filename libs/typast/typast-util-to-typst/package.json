@@ -1,6 +1,6 @@
 {
   "name": "typast-util-to-typst",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Serialize a `typast` (Typst) syntax tree to Typst source, escaping text so it renders literally.",
   "license": "GPL-3.0-or-later",
   "repository": {

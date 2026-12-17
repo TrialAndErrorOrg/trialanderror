@@ -1,6 +1,6 @@
 {
   "name": "typast-util-visit",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Walk every node of a typast tree, including code (call arguments, operands, …) that unist-util-visit does not reach",
   "license": "GPL-3.0-or-later",
   "repository": {

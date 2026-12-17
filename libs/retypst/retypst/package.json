@@ -1,6 +1,6 @@
 {
   "name": "retypst",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "unified processor to parse and serialize Typst (typast), like rehype for HTML",
   "license": "GPL-3.0-or-later",
   "repository": {

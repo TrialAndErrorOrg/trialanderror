@@ -1,6 +1,6 @@
 {
   "name": "unified-latex-util-to-typast",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Convert a unified-latex tree (a JOTE LaTeX article) into a typast (Typst) tree for the jote-article Typst template.",
   "license": "GPL-3.0-or-later",
   "repository": {

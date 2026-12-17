@@ -1,6 +1,6 @@
 {
   "name": "retypst-parse",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "retypst plugin (unified parser) that parses Typst source into a typast tree, with Typst's own parser",
   "license": "GPL-3.0-or-later",
   "repository": {

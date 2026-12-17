@@ -1,6 +1,6 @@
 {
   "name": "typast-util-from-string",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Parse Typst source into a typast syntax tree, with Typst's own parser (typst-syntax)",
   "license": "GPL-3.0-or-later",
   "repository": {

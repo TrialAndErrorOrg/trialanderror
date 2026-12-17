@@ -1,6 +1,6 @@
 {
   "name": "typast-util-to-string",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Get the text content of a typast (Typst) tree, including content in calls (footnotes, captions, cells)",
   "license": "GPL-3.0-or-later",
   "repository": {

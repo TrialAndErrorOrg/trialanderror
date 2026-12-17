@@ -1,6 +1,6 @@
 {
   "name": "typast-syntax-node",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Typst's own parser (typst-syntax), compiled to a Node.js addon with napi-rs, producing typast trees. Falls back to typast-syntax-wasm when no prebuilt binary fits the platform.",
   "license": "GPL-3.0-or-later",
   "repository": {

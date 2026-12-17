@@ -1,6 +1,6 @@
 {
   "name": "reoff-typast",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "reoff plugin to transform Word (ooxast) to Typst (typast).",
   "license": "GPL-3.0-or-later",
   "repository": {

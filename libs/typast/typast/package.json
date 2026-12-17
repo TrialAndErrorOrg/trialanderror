@@ -1,6 +1,6 @@
 {
   "name": "typast",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Type definitions for `typast` (Typst abstract syntax tree), a syntax for abstract syntax trees representing Typst documents in the [`unist`](https://github.com/syntax-tree/unist) format.",
   "license": "GPL-3.0-or-later",
   "repository": {

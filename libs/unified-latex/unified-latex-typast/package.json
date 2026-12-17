@@ -1,6 +1,6 @@
 {
   "name": "unified-latex-typast",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "unified plugin to transform a unified-latex (LaTeX) tree into a typast (Typst) tree.",
   "license": "GPL-3.0-or-later",
   "repository": {

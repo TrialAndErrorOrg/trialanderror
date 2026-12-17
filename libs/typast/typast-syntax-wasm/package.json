@@ -1,6 +1,6 @@
 {
   "name": "typast-syntax-wasm",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Typst's own parser (typst-syntax), compiled to WebAssembly, producing typast trees. Runs in browsers and Node.js.",
   "license": "GPL-3.0-or-later",
   "repository": {
