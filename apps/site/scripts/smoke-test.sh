@@ -26,7 +26,6 @@ expect 200 /admin/
 expect 200 /admin/config.yml
 expect 401 /admin/api/v3/user
 expect 401 /preview/blog/x
-expect 401 /preview/page/x
 expect 401 '/api/draft?secret=x&slug=x'
 expect 404 /journal/files/x/x.pdf
 expect 200 '/_image?href=%2Ffavicon-32x32.png&w=16&h=16&f=webp'

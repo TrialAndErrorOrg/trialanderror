@@ -145,8 +145,9 @@ jobs:
           for dir in native/typast-syntax-node-*; do
             cp "$dir"/*.node "libs/typast/typast-syntax-node/npm/${dir#native/typast-syntax-node-}/"
           done
+      # Only what gets published. The site needs 1Password to build and has its own workflow
       - name: Build
-        run: pnpm build
+        run: pnpm turbo run build --filter='./libs/**'
       # `pnpm pack` per package: rewrites workspace:^ ranges to real versions
       - id: pack
         uses: changesets/action/pack@v2
