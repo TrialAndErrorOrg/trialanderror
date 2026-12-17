@@ -117,11 +117,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # Skipped until COOLIFY_DEPLOY_URL is set in apps/site/.env.schema
+      # Not through pnpm: after `pnpm deploy --prod` it would reinstall the workspace first, and fail
       - name: Deploy
         working-directory: apps/site
         run: |
           # shellcheck disable=SC2016 # expanded by the inner shell, after varlock has filled them in
-          pnpm exec varlock run -- sh -c '
+          node_modules/.bin/varlock run -- sh -c '
             if [ -z "$COOLIFY_DEPLOY_URL" ]; then echo "No COOLIFY_DEPLOY_URL, not deploying"; exit 0; fi
             curl --fail --silent --show-error -X POST -H "Authorization: Bearer $COOLIFY_TOKEN" "$COOLIFY_DEPLOY_URL"
           '
