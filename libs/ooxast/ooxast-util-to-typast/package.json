@@ -1,6 +1,6 @@
 {
   "name": "ooxast-util-to-typast",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Convert an `ooxast` (Word document) syntax tree to a `typast` (Typst) syntax tree for the JOTE article template.",
   "license": "GPL-3.0-or-later",
   "repository": {

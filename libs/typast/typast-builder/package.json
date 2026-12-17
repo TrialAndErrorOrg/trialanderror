@@ -1,6 +1,6 @@
 {
   "name": "typast-builder",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Build typast (Typst) trees: node constructors, and a document model (paragraphs, lists, calls by name) that lowers to typast, for converters",
   "license": "GPL-3.0-or-later",
   "repository": {

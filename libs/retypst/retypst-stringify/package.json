@@ -1,6 +1,6 @@
 {
   "name": "retypst-stringify",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "retypst plugin (unified compiler) that serializes a typast tree to Typst source",
   "license": "GPL-3.0-or-later",
   "repository": {
